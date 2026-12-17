@@ -2,9 +2,9 @@
   "updated": "2026-12-17",
   "credits": "Team N1TRO",
   "summary": {
-    "total": 61,
-    "direct": 61,
-    "directOperators": 59
+    "total": 68,
+    "direct": 68,
+    "directOperators": 66
   },
   "sources": [
     {
@@ -1340,6 +1340,165 @@
       "sources": [],
       "note": "Ledger 보안팀(Donjon)이 검증하고 영향받는 데이터의 민감도에 따라 금액을 정합니다. 프랑스 제재 대상국 거주자는 제외됩니다.",
       "aliases": "레저 donjon"
+    },
+    {
+      "name": "Microsoft (MSRC 바운티)",
+      "operator": "Microsoft",
+      "category": "클라우드·호스팅",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": null,
+      "maximum": 250000,
+      "reward": "최대 US$250,000 (프로그램별 상이)",
+      "reporting": "MSRC Researcher Portal (자체)",
+      "payment": "Intigriti 경유 은행송금·PayPal·Payoneer 또는 Microsoft 자체 지급",
+      "policy": "https://www.microsoft.com/en-us/msrc/bounty/",
+      "payoutEvidence": {
+        "quote": "Researchers who are unable to use one of these providers may choose to use Microsoft's corporate payment system",
+        "url": "https://www.microsoft.com/en-us/msrc/bounty-guidelines"
+      },
+      "sources": [
+        "https://www.microsoft.com/en-us/msrc/bounty-guidelines"
+      ],
+      "note": "제보는 MSRC 자체 포털로만 받고 Microsoft가 심사합니다. 지급은 Intigriti(은행송금·PayPal·Payoneer)가 기본이지만, 이를 쓸 수 없으면 Microsoft 자체 지급 시스템을 고를 수 있어 플랫폼 가입이 필수는 아닙니다(자체 지급은 1~3개월 소요). 미국 제재국(이란·쿠바·시리아·북한·러시아·벨라루스) 거주자와 14세 미만은 제외됩니다.",
+      "aliases": "마이크로소프트 MSRC"
+    },
+    {
+      "name": "Apple Security Bounty",
+      "operator": "Apple",
+      "category": "전자기기",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": null,
+      "maximum": 2000000,
+      "reward": "최대 US$2,000,000",
+      "reporting": "Apple Security Research 자체 포털",
+      "payment": "미국 달러 보상금",
+      "policy": "https://security.apple.com/bounty/guidelines/",
+      "payoutEvidence": {
+        "quote": "Apple Security Bounty awards may not be paid to you if you are in any U.S. embargoed countries",
+        "url": "https://security.apple.com/terms-and-conditions/"
+      },
+      "sources": [
+        "https://security.apple.com/bounty/categories",
+        "https://security.apple.com/terms-and-conditions/"
+      ],
+      "note": "Apple 계정으로 Apple Security Research 포털에 직접 제보하고 Apple이 심사합니다. 약관상 지급 제한은 미국 금수국 거주자와 미국 제재 명단 등재자뿐입니다. 최고액은 사용자 조작 없는 네트워크 공격으로 커널을 장악하는 경우 US$2,000,000입니다. 공개 문서에 지급 수단 명칭은 없습니다.",
+      "aliases": "애플"
+    },
+    {
+      "name": "Mozilla (Firefox 등)",
+      "operator": "Mozilla",
+      "category": "개발 도구·AI",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": null,
+      "maximum": 20000,
+      "reward": "클라이언트 최대 US$20,000",
+      "reporting": "Bugzilla 버그바운티 양식 (자체)",
+      "payment": "미국 달러 보상금",
+      "policy": "https://www.mozilla.org/en-US/security/client-bug-bounty/",
+      "payoutEvidence": {
+        "quote": "All bounties paid will be at the discretion of the Mozilla Bounty Committee.",
+        "url": "https://www.mozilla.org/en-US/security/client-bug-bounty/"
+      },
+      "sources": [
+        "https://www.mozilla.org/en-US/security/bug-bounty/"
+      ],
+      "note": "Mozilla 자체 Bugzilla 양식으로 제보하고 Mozilla 바운티 위원회가 지급 여부와 금액을 정합니다. 참여 제한은 미국 제재 명단·제재국(쿠바·이란·북한 등)과 Mozilla 관계자뿐입니다. 웹 서비스는 별도 Web Bug Bounty로 운영됩니다. 공개 문서에 지급 수단 명칭은 없습니다.",
+      "aliases": "모질라 파이어폭스"
+    },
+    {
+      "name": "Ethereum Foundation",
+      "operator": "Ethereum Foundation",
+      "category": "금융",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": null,
+      "maximum": 1000000,
+      "reward": "최대 US$1,000,000 (ETH로 지급)",
+      "reporting": "자체 제보 양식",
+      "payment": "이더리움(ETH), 실명·신분 확인 필요",
+      "policy": "https://ethereum.org/en/bug-bounty/",
+      "payoutEvidence": {
+        "quote": "Rewards are paid out in ETH after the submission has been validated, usually a few days later.",
+        "url": "https://ethereum.org/en/bug-bounty/"
+      },
+      "sources": [],
+      "note": "이더리움 재단이 자체 양식으로 받아 검증합니다. 제재 명단 등재자는 지급 대상에서 빠지고, ETH 보상을 받으려면 실명과 신분 증명이 필요합니다(익명 제보는 보상 제외). 종료일은 정해져 있지 않습니다.",
+      "aliases": "이더리움 재단 EF"
+    },
+    {
+      "name": "KISA 소프트웨어 취약점 신고포상제",
+      "operator": "한국인터넷진흥원 (KISA)",
+      "category": "보안",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "KRW",
+      "minimum": null,
+      "maximum": 10000000,
+      "reward": "건당 최대 1,000만원 (분기별 평가)",
+      "reporting": "KISA 취약점 정보포털 신고 접수 (knvd.krcert.or.kr)",
+      "payment": "원화 포상금 (분기별 지급)",
+      "policy": "https://www.kisa.or.kr/1020901",
+      "payoutEvidence": {
+        "quote": "평가 점수에 따라 포상금 지급(분기별, 최대 1000만원/건)",
+        "url": "https://www.kisa.or.kr/1020901"
+      },
+      "sources": [
+        "https://knvd.krcert.or.kr",
+        "https://byline.network/2025/11/21-533/"
+      ],
+      "note": "KISA가 직접 접수·분석·평가해 포상합니다. 대상은 국·내외 거주 한국 국적자이고, 최신 버전 소프트웨어의 신규 취약점만 포상합니다. 운영 중인 홈페이지 등 서비스 취약점은 위법 소지가 있어 평가·포상에서 제외됩니다. 2025년 11월 기준 8년째 운영 중입니다.",
+      "aliases": "한국인터넷진흥원 KrCERT 신고포상제"
+    },
+    {
+      "name": "Telegram",
+      "operator": "Telegram",
+      "category": "메시징·이메일",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": 100,
+      "maximum": 100000,
+      "reward": "앱 수준 US$100–10,000, 프로토콜 수준 최대 US$100,000 이상",
+      "reporting": "이메일 (security@telegram.org)",
+      "payment": "미국 달러 보상금",
+      "policy": "https://core.telegram.org/bug-bounty",
+      "payoutEvidence": {
+        "quote": "In general, app-level changes can expect bounties ranging from $100 to $10,000.",
+        "url": "https://core.telegram.org/bug-bounty"
+      },
+      "sources": [],
+      "note": "Telegram이 이메일로 직접 받아 유효성과 보상액을 정하며, 외부 버그바운티 플랫폼에는 참여하지 않는다고 밝힙니다. 2014년부터 계속 운영 중이고 국적·거주지 제한은 없습니다(세금은 거주국 기준 본인 부담). 공개 문서에 지급 수단 명칭은 없습니다.",
+      "aliases": "텔레그램"
+    },
+    {
+      "name": "Patchstack (WordPress·npm)",
+      "operator": "Patchstack",
+      "category": "보안",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": null,
+      "maximum": 33000,
+      "reward": "건당 최대 US$33,000 + 월별 상금 풀",
+      "reporting": "Patchstack 자체 제보 양식",
+      "payment": "PayPal(US$50–499)·은행송금(US$500 이상), 수수료 Patchstack 부담",
+      "policy": "https://patchstack.com/bug-bounty/",
+      "payoutEvidence": {
+        "quote": "Payouts go out every month by PayPal or bank transfer, and we cover the fees.",
+        "url": "https://patchstack.com/bug-bounty/"
+      },
+      "sources": [
+        "https://patchstack.com/articles/bug-bounty-guidelines-rules/"
+      ],
+      "note": "Patchstack이 자체 양식으로 받은 WordPress·npm 취약점을 직접 검증하고 매달 지급합니다. 참여는 누구나 가능하고, 제재 등으로 지급이 막히면 상금은 풀로 돌아갑니다. US$50 미만은 최대 6개월 이월되며 지급 전 인보이스가 필요합니다.",
+      "aliases": "패치스택"
     }
   ]
 }

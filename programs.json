@@ -2,9 +2,9 @@
   "updated": "2026-12-17",
   "credits": "Team N1TRO",
   "summary": {
-    "total": 76,
-    "direct": 76,
-    "directOperators": 74
+    "total": 66,
+    "direct": 66,
+    "directOperators": 64
   },
   "sources": [
     {
@@ -1342,54 +1342,6 @@
       "aliases": "레저 donjon"
     },
     {
-      "name": "Apple Security Bounty",
-      "operator": "Apple",
-      "category": "전자기기",
-      "status": "direct",
-      "statusLabel": "직접 지급 확인",
-      "currency": "USD",
-      "minimum": null,
-      "maximum": 2000000,
-      "reward": "최대 US$2,000,000",
-      "reporting": "Apple Security Research 자체 포털",
-      "payment": "미국 달러 보상금 (지급 주기에 맞춰 지급)",
-      "policy": "https://security.apple.com/bounty/guidelines/",
-      "payoutEvidence": {
-        "quote": "Confirmed rewards will be issued in an upcoming payment cycle rather than when a fix becomes available",
-        "url": "https://security.apple.com/blog/apple-security-bounty-evolved/"
-      },
-      "sources": [
-        "https://security.apple.com/bounty/categories",
-        "https://security.apple.com/terms-and-conditions/",
-        "https://security.apple.com/blog/apple-security-bounty-evolved/"
-      ],
-      "note": "Apple 계정으로 Apple Security Research 포털에 직접 제보하고 Apple이 심사합니다. 확정된 보상은 지급 주기에 맞춰 지급되며, Apple은 2025년 10월 공식 블로그에서 800명 넘는 연구자에게 누적 US$3,500만 이상을 지급했다고 밝혔습니다. 약관상 지급 제한은 미국 금수국 거주자와 미국 제재 명단 등재자뿐입니다. 최고액은 사용자 조작 없는 네트워크 공격으로 커널을 장악하는 경우 US$2,000,000입니다.",
-      "aliases": "애플"
-    },
-    {
-      "name": "Mozilla (Firefox 등)",
-      "operator": "Mozilla",
-      "category": "개발 도구·AI",
-      "status": "direct",
-      "statusLabel": "직접 지급 확인",
-      "currency": "USD",
-      "minimum": null,
-      "maximum": 20000,
-      "reward": "클라이언트 최대 US$20,000",
-      "reporting": "Bugzilla 버그바운티 양식 (자체)",
-      "payment": "미국 달러 보상금",
-      "policy": "https://www.mozilla.org/en-US/security/client-bug-bounty/",
-      "payoutEvidence": {
-        "quote": "You must be old enough to be eligible to participate in and receive payment from this program in your jurisdiction",
-        "url": "https://www.mozilla.org/en-US/security/bug-bounty/"
-      },
-      "sources": [
-        "https://www.mozilla.org/en-US/security/client-bug-bounty/"
-      ],
-      "note": "Mozilla 자체 Bugzilla 양식으로 제보하고 Mozilla 바운티 위원회가 지급 여부와 금액을 정합니다. 클라이언트 취약점은 최대 US$20,000입니다. 참여 제한은 나이(거주지 법상 보상 수령 가능 연령), 미국 제재 명단·제재국(쿠바·이란·북한 등), Mozilla 관계자뿐입니다. 웹 서비스는 별도 Web Bug Bounty로 운영됩니다.",
-      "aliases": "모질라 파이어폭스"
-    },
-    {
       "name": "Ethereum Foundation",
       "operator": "Ethereum Foundation",
       "category": "금융",
@@ -1435,29 +1387,6 @@
       "aliases": "한국인터넷진흥원 KrCERT 신고포상제"
     },
     {
-      "name": "Telegram",
-      "operator": "Telegram",
-      "category": "메시징·이메일",
-      "status": "direct",
-      "statusLabel": "직접 지급 확인",
-      "currency": "USD",
-      "minimum": 100,
-      "maximum": 100000,
-      "reward": "앱 수준 US$100–10,000, 프로토콜 수준 최대 US$100,000 이상",
-      "reporting": "이메일 (security@telegram.org)",
-      "payment": "미국 달러 보상금",
-      "policy": "https://core.telegram.org/bug-bounty",
-      "payoutEvidence": {
-        "quote": "In general, app-level changes can expect bounties ranging from $100 to $10,000.",
-        "url": "https://core.telegram.org/bug-bounty"
-      },
-      "sources": [
-        "https://telegram.org/blog/crowdsourcing-a-more-secure-future"
-      ],
-      "note": "Telegram이 이메일로 직접 받아 유효성과 보상액을 정하며, 외부 버그바운티 플랫폼에는 참여하지 않는다고 밝힙니다. 코드나 설정 변경으로 이어진 유효 제보가 보상 대상이고, 2014년부터 계속 운영 중입니다. 국적·거주지 제한은 없습니다(세금은 거주국 기준 본인 부담). 2013년 공식 블로그에 연구자 1명에게 US$100,000를 보상한 사례가 있습니다.",
-      "aliases": "텔레그램"
-    },
-    {
       "name": "Patchstack (WordPress·npm)",
       "operator": "Patchstack",
       "category": "보안",
@@ -1479,27 +1408,6 @@
       ],
       "note": "Patchstack이 자체 양식으로 받은 WordPress·npm 취약점을 직접 검증하고 매달 지급합니다. 참여는 누구나 가능하고, 제재 등으로 지급이 막히면 상금은 풀로 돌아갑니다. US$50 미만은 최대 6개월 이월되며 지급 전 인보이스가 필요합니다.",
       "aliases": "패치스택"
-    },
-    {
-      "name": "Glia",
-      "operator": "Glia",
-      "category": "업무 SaaS",
-      "status": "direct",
-      "statusLabel": "직접 지급 확인",
-      "currency": "USD",
-      "minimum": 200,
-      "maximum": null,
-      "reward": "Low US$200 이상 ~ Critical US$5,000 이상 (상한 없음)",
-      "reporting": "이메일 (자체 접수 주소)",
-      "payment": "미국 달러 보상금 (검증·수정 후 지급)",
-      "policy": "https://www.glia.com/security-bounty",
-      "payoutEvidence": {
-        "quote": "Bounties will be paid only after the reported vulnerability has been verified and fixed.",
-        "url": "https://www.glia.com/security-bounty"
-      },
-      "sources": [],
-      "note": "Glia 보안팀이 전용 이메일로만 제보를 받아 검증합니다. 보상 상한은 없다고 명시합니다. 제재 대상 지역의 개인·법인만 보상에서 제외됩니다.",
-      "aliases": "글리아"
     },
     {
       "name": "City-Data",
@@ -1542,132 +1450,6 @@
       "sources": [],
       "note": "프랑스 호스팅사 alwaysdata가 자체 버그 추적 시스템으로만 제보를 받습니다. 현직·퇴사 1년 이내 직원과 계약자 외에는 국적·거주지 제한이 없습니다.",
       "aliases": "올웨이즈데이터"
-    },
-    {
-      "name": "Hubstaff",
-      "operator": "Hubstaff",
-      "category": "업무 SaaS",
-      "status": "direct",
-      "statusLabel": "직접 지급 확인",
-      "currency": "USD",
-      "minimum": 100,
-      "maximum": 100,
-      "reward": "유효 버그당 US$100",
-      "reporting": "이메일 (security@hubstaff.com)",
-      "payment": "미국 달러 보상금",
-      "policy": "https://hubstaff.com/bug-bounty",
-      "payoutEvidence": {
-        "quote": "We pay $100 USD per accepted bug.",
-        "url": "https://hubstaff.com/bug-bounty"
-      },
-      "sources": [],
-      "note": "Hubstaff가 이메일로 직접 받아 판단합니다. 국적·거주지 제한 조항은 없습니다. 정책 최종 수정일은 2019-04-26로 오래됐지만 종료 공지는 없습니다.",
-      "aliases": "허브스태프"
-    },
-    {
-      "name": "Hypixel",
-      "operator": "Hypixel",
-      "category": "웹 서비스",
-      "status": "direct",
-      "statusLabel": "직접 지급 확인",
-      "currency": "USD",
-      "minimum": null,
-      "maximum": null,
-      "reward": "금액 비공개 (기본 미국 달러 지급)",
-      "reporting": "이메일 (자체 접수 주소)",
-      "payment": "미국 달러",
-      "policy": "https://hypixel.net/bounty",
-      "payoutEvidence": {
-        "quote": "Payout will be in the United States Dollar (USD) by default.",
-        "url": "https://hypixel.net/bounty"
-      },
-      "sources": [],
-      "note": "Minecraft 서버 Hypixel이 이메일로만 제보를 받습니다. 보상은 만 18세 이상만 받을 수 있고, 법적으로 지급이 금지된 사람과 직원·가족은 제외됩니다. 국가 제한 조항은 없습니다.",
-      "aliases": "하이픽셀"
-    },
-    {
-      "name": "Stay22",
-      "operator": "Stay22",
-      "category": "웹 서비스",
-      "status": "direct",
-      "statusLabel": "직접 지급 확인",
-      "currency": "USD",
-      "minimum": 100,
-      "maximum": 2000,
-      "reward": "US$100–2,000 (CVSS 등급별)",
-      "reporting": "이메일 (security@stay22.com)",
-      "payment": "미국 달러 보상금 (영업일 15일 내 지급)",
-      "policy": "https://stay22.com/bugbounty",
-      "payoutEvidence": {
-        "quote": "Time to reward payout: 15 business days",
-        "url": "https://stay22.com/bugbounty"
-      },
-      "sources": [],
-      "note": "Stay22가 이메일로 받아 유효성과 지급액을 정합니다. 보상표는 Low US$100, Medium US$200, High US$500, Critical US$2,000입니다. 국적·거주지 제한 조항은 없습니다.",
-      "aliases": ""
-    },
-    {
-      "name": "T-Mobile Czech Republic",
-      "operator": "T-Mobile Czech Republic",
-      "category": "통신",
-      "status": "direct",
-      "statusLabel": "직접 지급 확인",
-      "currency": "CZK",
-      "minimum": null,
-      "maximum": 40000,
-      "reward": "최대 40,000 CZK (SQLi·RCE)",
-      "reporting": "이메일 (bugbounty-CZ@t-mobile.cz)",
-      "payment": "체코 코루나 보상금",
-      "policy": "https://www.t-mobile.cz/bug-bounty",
-      "payoutEvidence": {
-        "quote": "SQL (exploitable) - odměna až 40 000 Kč.",
-        "url": "https://www.t-mobile.cz/bug-bounty"
-      },
-      "sources": [],
-      "note": "T-Mobile 체코가 이메일로 직접 받습니다. 보상표는 SQLi·RCE 최대 40,000 CZK, 인증 CSRF 최대 20,000 CZK, LFI/RFI 최대 10,000 CZK입니다. 회사가 종료를 공지할 때까지 운영하며, 도이치텔레콤 그룹 전·현직 직원과 친족만 제외됩니다.",
-      "aliases": "티모바일 체코"
-    },
-    {
-      "name": "S-Communication Services",
-      "operator": "S-Communication Services",
-      "category": "금융",
-      "status": "direct",
-      "statusLabel": "직접 지급 확인",
-      "currency": "",
-      "minimum": null,
-      "maximum": null,
-      "reward": "금액 비공개 (심각도·유형별)",
-      "reporting": "이메일 (bugbounty@s-communication.de)",
-      "payment": "인보이스 제출 후 지급",
-      "policy": "https://www.s-communication.de/BugBounty.html",
-      "payoutEvidence": {
-        "quote": "A payout can only be made if the participant in the Bug Bounty Program submits an appropriate invoice",
-        "url": "https://www.s-communication.de/BugBounty.html"
-      },
-      "sources": [],
-      "note": "독일 저축은행(Sparkasse) 계열 S-Communication Services가 이메일로 직접 받습니다. 지급은 참가자가 인보이스를 내야 이뤄집니다. 전·현직 직원과 협력사만 참여할 수 없습니다.",
-      "aliases": "Sparkasse"
-    },
-    {
-      "name": "Alaan",
-      "operator": "Alaan",
-      "category": "금융",
-      "status": "direct",
-      "statusLabel": "직접 지급 확인",
-      "currency": "USD",
-      "minimum": 100,
-      "maximum": 1500,
-      "reward": "US$100–1,500 (Medium–Critical)",
-      "reporting": "자체 제보 양식",
-      "payment": "미국 달러 보상금 (검증 후 지급)",
-      "policy": "https://www.alaan.com/bug-bounty-program",
-      "payoutEvidence": {
-        "quote": "Rewards will be issued only after successful validation of the reported vulnerability.",
-        "url": "https://www.alaan.com/bug-bounty-program"
-      },
-      "sources": [],
-      "note": "UAE 핀테크 Alaan이 공식 양식으로만 받아 검증합니다. 지급 전 신원·세금 정보 확인이 있을 수 있고, 국적·거주지 제한 조항은 없습니다.",
-      "aliases": ""
     }
   ]
 }

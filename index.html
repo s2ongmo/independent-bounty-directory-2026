@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Team N1TRO의 독립 버그바운티 조사. 공식 정책, 제보 경로, 보상금과 지급 수단을 비교합니다.">
+  <meta name="theme-color" content="#13282a">
+  <title>독립 버그바운티 디렉터리 · Team N1TRO</title>
+  <link rel="stylesheet" href="./styles.css?v=verified-20261217b">
+  <script src="./directory.js?v=verified-20261217b" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#directory">목록 바로가기</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="./"><span class="mark" aria-hidden="true"></span>Team N1TRO</a>
+      <nav aria-label="페이지 탐색">
+        <a href="#method">조사 기준</a>
+        <a href="./programs.json">JSON</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro" aria-labelledby="title">
+      <div class="wrap intro-inner">
+        <p class="as-of"><span aria-hidden="true"></span><time id="checked-date" datetime="2026-12-17">2026년 12월 17일 확인</time></p>
+        <h1 id="title">독립 버그바운티</h1>
+        <p class="intro-copy">공식 정책에서 운영 주체의 자체 접수·심사와 현금 지급을 확인한 프로그램입니다.</p>
+        <p class="verified-count"><strong id="total">—</strong><span>검증 완료 프로그램</span></p>
+      </div>
+    </section>
+
+    <section id="directory" class="wrap directory" aria-labelledby="directory-title">
+      <div class="section-heading">
+        <h2 id="directory-title">프로그램 목록</h2>
+        <button class="button button-export" id="export" type="button" disabled>CSV 내려받기 <span aria-hidden="true">↓</span></button>
+      </div>
+      <form class="filter-form" autocomplete="off" aria-label="프로그램 검색 및 필터">
+        <div class="query-field field">
+          <label for="search">검색</label>
+          <div class="search-box"><span aria-hidden="true"></span><input type="search" id="search" name="q" placeholder="프로그램 또는 운영사 이름"></div>
+        </div>
+        <div class="field">
+          <label for="category">분야</label>
+          <select id="category" name="category"><option value="">전체 분야</option></select>
+        </div>
+        <div class="field">
+          <label for="currency">통화</label>
+          <select id="currency" name="currency"><option value="">전체 통화</option></select>
+        </div>
+        <div class="field">
+          <label for="order">정렬</label>
+          <select id="order" name="order">
+            <option value="name">프로그램 이름순</option>
+            <option value="reward">통화별 보상 상한순</option>
+          </select>
+        </div>
+      </form>
+      <p class="result-count" id="result-count" role="status">목록을 불러오는 중입니다.</p>
+      <div class="table-shell">
+        <table aria-describedby="result-count" role="table">
+          <caption class="visually-hidden">버그바운티 공식 정책 검토 결과</caption>
+          <thead>
+            <tr role="row">
+              <th scope="col">프로그램</th>
+              <th scope="col">공개 보상</th>
+              <th scope="col">접수·지급</th>
+              <th scope="col">정책 근거</th>
+            </tr>
+          </thead>
+          <tbody id="programs"></tbody>
+        </table>
+        <p id="empty" class="empty" hidden>조건에 맞는 프로그램이 없습니다.</p>
+      </div>
+      <noscript><p>목록 검색에는 JavaScript가 필요합니다. <a href="./programs.json">JSON 데이터 열기</a></p></noscript>
+    </section>
+
+    <section id="method" class="wrap methodology" aria-labelledby="method-title">
+      <h2 id="method-title">조사 기준과 출처</h2>
+      <div class="method-columns">
+        <div>
+          <h3>공개 정책 확인 기준</h3>
+          <ul class="method-list">
+            <li>운영 주체의 공식 이메일이나 자체 포털로 신규 제보를 받습니다.</li>
+            <li>운영 주체가 제보를 검증하고 보상 여부를 결정합니다.</li>
+            <li>버그바운티 플랫폼 없이 법정화폐를 받을 수 있는 방식이 공식 정책에 명시돼 있습니다.</li>
+          </ul>
+          <p>각 항목의 지급 근거를 펼치면 공식 정책에서 발췌한 지급 문구를 볼 수 있습니다. 유효한 제보를 제출했을 때의 보상 조건과 참가 자격은 해당 정책을 따릅니다.</p>
+        </div>
+        <div>
+          <h3>후보 출처</h3>
+          <p>GitHub 원본의 정책 링크를 후보 수집에 사용했습니다. 순위를 매길 때 각 통화의 보상 상한은 해당 통화 안에서 비교합니다.</p>
+          <ul id="sources" class="source-list"></ul>
+          <p>확인 범위는 운영 주체가 공개한 접수·지급 정책입니다. 같은 운영 주체의 프로그램도 접수 규칙과 보상표가 각각 공개된 경우 개별 행으로 표시합니다.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <small>조사·편집 <strong>Team N1TRO</strong></small>
+      <a href="#method">조사 기준과 출처</a>
+    </div>
+  </footer>
+
+  <template id="program-row">
+    <tr role="row">
+      <td class="program" data-label="프로그램"><a class="program-name" target="_blank" rel="noopener noreferrer"></a><span class="subtle program-category"></span></td>
+      <td class="reward" data-label="공개 보상"></td>
+      <td class="channels" data-label="접수·지급"><span class="reporting"></span><span class="payment subtle"></span></td>
+      <td class="evidence" data-label="정책 근거">
+        <span class="evidence-note"></span>
+        <span class="links"></span>
+        <details class="payout-proof">
+          <summary>지급 근거 원문</summary>
+          <blockquote class="payout-quote"></blockquote>
+          <a class="payout-policy" target="_blank" rel="noopener noreferrer">공식 지급 조항 ↗</a>
+        </details>
+      </td>
+    </tr>
+  </template>
+</body>
+</html>

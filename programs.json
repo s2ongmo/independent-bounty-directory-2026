@@ -1,0 +1,1345 @@
+{
+  "updated": "2026-12-17",
+  "credits": "Team N1TRO",
+  "summary": {
+    "total": 61,
+    "direct": 61,
+    "directOperators": 59
+  },
+  "sources": [
+    {
+      "name": "Lissy93 / bug-bounties",
+      "url": "https://github.com/Lissy93/bug-bounties/blob/6a24e245a766ec72896c3a7c1da96f70e4c4229f/independent-programs.yml"
+    },
+    {
+      "name": "disclose / diodb",
+      "url": "https://github.com/disclose/diodb/blob/c181d0d9a80bee0091bdb5f22536bcc377464aed/program-list.json"
+    },
+    {
+      "name": "Self-Hosted Bug Bounty Programs",
+      "url": "https://github.com/ashikkunjumon/Self-Hosted-Bug-Bounty-Programs/blob/81ac340ad3bf981cdcbf1e55a21aea667a8f9058/programs.json"
+    },
+    {
+      "name": "arkadiyt / 공개 플랫폼 목록",
+      "url": "https://github.com/arkadiyt/bounty-targets-data/tree/9e13d64b35c901b79934aae190a1bcfce0951e04"
+    }
+  ],
+  "programs": [
+    {
+      "name": "PythonAnywhere",
+      "operator": "PythonAnywhere",
+      "category": "클라우드·호스팅",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": 50,
+      "maximum": 1000,
+      "reward": "US$50–1,000 이상",
+      "reporting": "이메일",
+      "payment": "PayPal",
+      "policy": "https://help.pythonanywhere.com/pages/BugBounty/",
+      "payoutEvidence": {
+        "quote": "Payouts are made by PayPal",
+        "url": "https://help.pythonanywhere.com/pages/BugBounty/"
+      },
+      "sources": [],
+      "note": "PythonAnywhere가 신고를 심사하고, 최고 심각도에는 US$1,000 이상도 지급할 수 있습니다.",
+      "aliases": "파이썬애니웨어 파이썬 애니웨어"
+    },
+    {
+      "name": "Betterteam",
+      "operator": "Betterteam",
+      "category": "업무 SaaS",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": 50,
+      "maximum": 2000,
+      "reward": "US$50–2,000",
+      "reporting": "이메일",
+      "payment": "PayPal 또는 은행 송금",
+      "policy": "https://www.betterteam.com/bug-bounty",
+      "payoutEvidence": {
+        "quote": "We pay rewards in US dollars by PayPal or bank transfer",
+        "url": "https://www.betterteam.com/bug-bounty"
+      },
+      "sources": [
+        "https://www.betterteam.com/bug-bounty-terms"
+      ],
+      "note": "기본 제보는 자체 이메일로 받습니다. 외부 바운티 프로필은 테스트 한도 확대 신청 시 고려하는 조건 중 하나입니다.",
+      "aliases": ""
+    },
+    {
+      "name": "Fastmail",
+      "operator": "Fastmail",
+      "category": "메시징·이메일",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": 100,
+      "maximum": 5000,
+      "reward": "US$100–5,000",
+      "reporting": "이메일",
+      "payment": "PayPal 또는 Wise",
+      "policy": "https://www.fastmail.com/bug-bounty/",
+      "payoutEvidence": {
+        "quote": "Bounties are paid via PayPal or WISE.",
+        "url": "https://www.fastmail.com/bug-bounty/"
+      },
+      "sources": [],
+      "note": "적격 여부는 Fastmail이 판단합니다. 정책은 Fastmail 및 Topicbox에서 찾은 적격 문제에 적용됩니다.",
+      "aliases": ""
+    },
+    {
+      "name": "FlowCrypt",
+      "operator": "FlowCrypt",
+      "category": "메시징·이메일",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": 10,
+      "maximum": 5000,
+      "reward": "US$10–5,000",
+      "reporting": "이메일",
+      "payment": "은행 송금 또는 PayPal",
+      "policy": "https://flowcrypt.com/docs/technical/security/bug-bounty.html",
+      "payoutEvidence": {
+        "quote": "If you’re in Europe we can deposit the reward directly into your bank account.",
+        "url": "https://flowcrypt.com/docs/technical/security/bug-bounty.html"
+      },
+      "sources": [],
+      "note": "유럽에서는 계좌 입금, 그 밖의 지역에서는 PayPal이 기본이고 US$500 초과 송금도 고려합니다.",
+      "aliases": ""
+    },
+    {
+      "name": "Jumpseller",
+      "operator": "Jumpseller",
+      "category": "전자상거래",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": 60,
+      "maximum": 2500,
+      "reward": "US$60–2,500 (기본표)",
+      "reporting": "자체 양식",
+      "payment": "PayPal",
+      "policy": "https://jumpseller.com/security/bug-bounty-program/",
+      "payoutEvidence": {
+        "quote": "Payments via PayPal only.",
+        "url": "https://jumpseller.com/security/bug-bounty-program/"
+      },
+      "sources": [
+        "https://jumpseller.com/security/report-vulnerability"
+      ],
+      "note": "보상액은 Jumpseller가 정합니다. 기본표 상한을 넘는 보너스가 있을 수 있습니다.",
+      "aliases": ""
+    },
+    {
+      "name": "MONETA Money Bank",
+      "operator": "MONETA Money Bank",
+      "category": "금융",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "EUR",
+      "minimum": 120,
+      "maximum": 2000,
+      "reward": "€120–2,000",
+      "reporting": "이메일",
+      "payment": "유로 은행 송금",
+      "policy": "https://www.moneta.cz/bug-bounty",
+      "payoutEvidence": {
+        "quote": "Reward will be paid via a wire transfer to your bank account in Euros (EUR).",
+        "url": "https://www.moneta.cz/bug-bounty"
+      },
+      "sources": [],
+      "note": "은행이 전용 이메일로 직접 접수하고 보상액을 결정합니다.",
+      "aliases": ""
+    },
+    {
+      "name": "Onidel Cloud",
+      "operator": "Onidel Cloud",
+      "category": "클라우드·호스팅",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": 50,
+      "maximum": 500,
+      "reward": "US$50–500",
+      "reporting": "자체 지원 티켓",
+      "payment": "PayPal·Wise·은행 송금",
+      "policy": "https://kb.onidel.com/hc/kb/articles/1775831946-bug-bounty-program",
+      "payoutEvidence": {
+        "quote": "PayPal, Wise and Wire-transfer ( $50 and more )",
+        "url": "https://kb.onidel.com/hc/kb/articles/1775831946-bug-bounty-program"
+      },
+      "sources": [],
+      "note": "현금 지급 선택지는 US$50 이상에 적용됩니다. 서비스 크레딧으로 받는 구간은 금액 계산에서 제외했습니다.",
+      "aliases": ""
+    },
+    {
+      "name": "Porkbun",
+      "operator": "Porkbun",
+      "category": "클라우드·호스팅",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": null,
+      "maximum": 750,
+      "reward": "최대 US$750",
+      "reporting": "이메일",
+      "payment": "본인 명의 PayPal",
+      "policy": "https://porkbun.com/products/bug_bounty",
+      "payoutEvidence": {
+        "quote": "Bounties are paid by PayPal to an account in your own name.",
+        "url": "https://porkbun.com/products/bug_bounty"
+      },
+      "sources": [],
+      "note": "Bugcrowd 분류표를 참고합니다. Porkbun이 이메일을 받아 합격 건과 보상을 직접 검토합니다.",
+      "aliases": ""
+    },
+    {
+      "name": "Gladia",
+      "operator": "Gladia",
+      "category": "개발 도구·AI",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": 50,
+      "maximum": 2000,
+      "reward": "US$50–2,000",
+      "reporting": "자체 양식",
+      "payment": "미국 달러 은행 송금",
+      "policy": "https://www.gladia.io/bug-bounty",
+      "payoutEvidence": {
+        "quote": "Rewards are paid in USD, by bank transfer.",
+        "url": "https://www.gladia.io/bug-bounty"
+      },
+      "sources": [
+        "https://www.gladia.io/bug-bounty-report"
+      ],
+      "note": "Gladia 보안팀이 접수하고 평가합니다. 공개 정책에 송금 방식이 명시돼 있습니다.",
+      "aliases": ""
+    },
+    {
+      "name": "CloudCannon",
+      "operator": "CloudCannon",
+      "category": "클라우드·호스팅",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": 50,
+      "maximum": 100,
+      "reward": "US$50–100",
+      "reporting": "자체 양식",
+      "payment": "Wise",
+      "policy": "https://cloudcannon.com/bug-bounty/",
+      "payoutEvidence": {
+        "quote": "Monetary rewards are paid by Wise Bank transactions only",
+        "url": "https://cloudcannon.com/bug-bounty/"
+      },
+      "sources": [],
+      "note": "현재 현금 보상 대상은 치명 등급입니다. CloudCannon이 보고서를 평가하고 보상 여부를 결정합니다.",
+      "aliases": ""
+    },
+    {
+      "name": "Hosting Ukraine",
+      "operator": "Hosting Ukraine",
+      "category": "클라우드·호스팅",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": 50,
+      "maximum": 1000,
+      "reward": "US$50–1,000",
+      "reporting": "이메일",
+      "payment": "PayPal·은행계좌·카드",
+      "policy": "https://www.ukraine.com.ua/info/bug-bounty/",
+      "payoutEvidence": {
+        "quote": "Ми виплачуємо винагороду через PayPal, на розрахунковий рахунок або на картку.",
+        "url": "https://www.ukraine.com.ua/info/bug-bounty/"
+      },
+      "sources": [],
+      "note": "호스팅 사업자가 이메일로 접수하고 심각도에 따라 보상합니다.",
+      "aliases": ""
+    },
+    {
+      "name": "Zürcher Kantonalbank",
+      "operator": "Zürcher Kantonalbank",
+      "category": "금융",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "CHF",
+      "minimum": 100,
+      "maximum": 2000,
+      "reward": "CHF 100–2,000",
+      "reporting": "이메일",
+      "payment": "스위스프랑 은행 송금",
+      "policy": "https://www.zkb.ch/reporting-security-vulnerabilities",
+      "payoutEvidence": {
+        "quote": "The payment is made as wire transfer in Swiss Francs (CHF).",
+        "url": "https://www.zkb.ch/reporting-security-vulnerabilities"
+      },
+      "sources": [
+        "https://www.zkb.ch/.well-known/security.txt"
+      ],
+      "note": "공식 보안 연락처로 암호화해 제출합니다. 은행이 심사하고 유효한 IBAN 및 BIC를 요청합니다.",
+      "aliases": ""
+    },
+    {
+      "name": "Groupize.ai",
+      "operator": "Groupize.ai",
+      "category": "업무 SaaS",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": 50,
+      "maximum": null,
+      "reward": "기본 US$50",
+      "reporting": "이메일",
+      "payment": "PayPal (인보이스 미사용 시)",
+      "policy": "https://groupize.ai/bug-bounty-program/",
+      "payoutEvidence": {
+        "quote": "Non-invoice payments are made via PayPal.",
+        "url": "https://groupize.ai/bug-bounty-program/"
+      },
+      "sources": [],
+      "note": "엔지니어링 팀이 평가합니다. 영향이 큰 보고서에는 기본액보다 더 지급할 수 있습니다.",
+      "aliases": ""
+    },
+    {
+      "name": "Swisscom",
+      "operator": "Swisscom",
+      "category": "통신",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "CHF",
+      "minimum": 100,
+      "maximum": 10000,
+      "reward": "CHF 100–10,000",
+      "reporting": "자체 포털",
+      "payment": "스위스프랑 은행 송금",
+      "policy": "https://github.com/swisscom/bugbounty",
+      "payoutEvidence": {
+        "quote": "Rewards are paid out in Swiss francs (CHF) by bank transfer only.",
+        "url": "https://github.com/swisscom/bugbounty"
+      },
+      "sources": [
+        "https://portal.bugbounty.swisscom.ch/"
+      ],
+      "note": "Swisscom 팀이 평가합니다. 공식 정책은 Swisscom이 관리하는 GitHub 저장소에 공개돼 있습니다.",
+      "aliases": ""
+    },
+    {
+      "name": "Livesport",
+      "operator": "Livesport",
+      "category": "웹 서비스",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": null,
+      "maximum": 2000,
+      "reward": "최대 US$2,000",
+      "reporting": "자체 포털",
+      "payment": "은행 송금",
+      "policy": "https://bugbounty.livesport.eu/docs/Vulnerability%20Disclosure%20Policy.pdf",
+      "payoutEvidence": {
+        "quote": "Rewards are paid in money via a wire transfer only.",
+        "url": "https://bugbounty.livesport.eu/docs/Vulnerability%20Disclosure%20Policy.pdf"
+      },
+      "sources": [
+        "https://bugbounty.livesport.eu/"
+      ],
+      "note": "Livesport 보안팀이 자체 포털에서 접수합니다. 지급은 USD 또는 CZK로 이루어질 수 있습니다.",
+      "aliases": ""
+    },
+    {
+      "name": "Zoho / ManageEngine",
+      "operator": "Zoho",
+      "category": "업무 SaaS",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": 50,
+      "maximum": 3000,
+      "reward": "US$50–3,000 (기본표)",
+      "reporting": "Zoho 자체 포털",
+      "payment": "인도는 INR 송금, 그 외에는 USD PayPal",
+      "policy": "https://bugbounty.zohocorp.com/bb/info",
+      "payoutEvidence": {
+        "quote": "For Indian participants, in INR through wire transfer; For participants from outside India, in USD through PayPal",
+        "url": "https://bugbounty.zohocorp.com/bb/info"
+      },
+      "sources": [],
+      "note": "Zoho가 보상을 결정합니다. 정책에 아마존 상품권 선택지도 있어 금전 지급 경로만 기록했습니다.",
+      "aliases": ""
+    },
+    {
+      "name": "Samsung Smart TV·오디오·디스플레이",
+      "operator": "Samsung Electronics",
+      "category": "전자기기",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": null,
+      "minimum": null,
+      "maximum": null,
+      "reward": "등급별 산정",
+      "reporting": "이메일 (공식 서식·PGP 암호화)",
+      "payment": "신고자 본인 명의 은행계좌",
+      "policy": "https://security.samsungtv.com/bugbountyProgram",
+      "payoutEvidence": {
+        "quote": "Reward payments will be made exclusively to a personal bank account held in the reporter's name.",
+        "url": "https://security.samsungtv.com/bugbountyProgram"
+      },
+      "sources": [
+        "https://security.samsungtv.com/reportVulnerability"
+      ],
+      "note": "공식 신고서 양식을 PGP로 암호화해 secbugbounty@samsung.com으로 보냅니다. 삼성 보안팀이 검증하고 보상 여부와 금액을 결정합니다.",
+      "aliases": "삼성 삼성전자 삼성 TV 모바일"
+    },
+    {
+      "name": "OffSec",
+      "operator": "OffSec",
+      "category": "보안",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": 200,
+      "maximum": 1000,
+      "reward": "US$200–1,000",
+      "reporting": "이메일",
+      "payment": "PayPal 또는 은행 송금",
+      "policy": "https://www.offsec.com/community/bug-bounty/",
+      "payoutEvidence": {
+        "quote": "are paid in US dollars and payment is made via PayPal or bank wire transfer only.",
+        "url": "https://www.offsec.com/community/bug-bounty/"
+      },
+      "sources": [],
+      "note": "공식 정책에서 US$200·500·1,000의 보상 구간과 지급 수단을 제시합니다.",
+      "aliases": ""
+    },
+    {
+      "name": "Spreaker",
+      "operator": "Spreaker",
+      "category": "미디어",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": 100,
+      "maximum": 1000,
+      "reward": "US$100–1,000",
+      "reporting": "이메일",
+      "payment": "PayPal",
+      "policy": "https://help.spreaker.com/en/articles/5123644-bug-bounty-program",
+      "payoutEvidence": {
+        "quote": "Rewards for qualifying bugs range from $100 to $1,000, sent to your PayPal account.",
+        "url": "https://help.spreaker.com/en/articles/5123644-bug-bounty-program"
+      },
+      "sources": [],
+      "note": "Spreaker가 결정하며, 미국에서 발송한 PayPal 송금을 받을 수 있어야 합니다.",
+      "aliases": ""
+    },
+    {
+      "name": "Behind the Name",
+      "operator": "Behind the Name",
+      "category": "웹 서비스",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": 40,
+      "maximum": 200,
+      "reward": "US$40–200",
+      "reporting": "이메일",
+      "payment": "PayPal",
+      "policy": "https://www.behindthename.com/info/bugbounty",
+      "payoutEvidence": {
+        "quote": "Bounties are paid via PayPal.",
+        "url": "https://www.behindthename.com/info/bugbounty"
+      },
+      "sources": [],
+      "note": "공식 프로그램의 등급표에 따라 직접 지급합니다.",
+      "aliases": ""
+    },
+    {
+      "name": "Bentley Systems",
+      "operator": "Bentley Systems",
+      "category": "업무 SaaS",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": null,
+      "maximum": null,
+      "reward": "개별 산정",
+      "reporting": "자체 양식",
+      "payment": "PayPal",
+      "policy": "https://www.bentley.com/en/legal/bug-bounty-report/",
+      "payoutEvidence": {
+        "quote": "Compensation is only provided through PayPal.",
+        "url": "https://www.bentley.com/en/legal/bug-bounty-report/"
+      },
+      "sources": [],
+      "note": "금액과 적격 여부는 Bentley가 결정합니다. 회사가 수령자 본인의 PayPal 계정으로 지급합니다.",
+      "aliases": ""
+    },
+    {
+      "name": "Abusix",
+      "operator": "Abusix",
+      "category": "보안",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": null,
+      "maximum": 1000,
+      "reward": "최대 US$1,000",
+      "reporting": "이메일",
+      "payment": "PayPal",
+      "policy": "https://abusix.com/security/disclosure/",
+      "payoutEvidence": {
+        "quote": "Rewards are paid via PayPal.",
+        "url": "https://abusix.com/security/disclosure/"
+      },
+      "sources": [],
+      "note": "공식 공개 정책의 심각도 표와 PayPal 지급 조항을 함께 확인했습니다.",
+      "aliases": ""
+    },
+    {
+      "name": "Make",
+      "operator": "Make",
+      "category": "업무 SaaS",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": null,
+      "minimum": null,
+      "maximum": null,
+      "reward": "개별 산정",
+      "reporting": "이메일",
+      "payment": "은행 송금",
+      "policy": "https://www.make.com/bounty",
+      "payoutEvidence": {
+        "quote": "All rewards are issued strictly via direct bank transfer.",
+        "url": "https://www.make.com/bounty"
+      },
+      "sources": [],
+      "note": "Make 보안 이메일로 보고합니다. 회사가 적격성을 판단하며 지급에는 당좌계좌가 필요합니다. Wise 사용은 선택 사항입니다.",
+      "aliases": ""
+    },
+    {
+      "name": "WhatRuns",
+      "operator": "WhatRuns",
+      "category": "개발 도구·AI",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": 100,
+      "maximum": 5000,
+      "reward": "US$100–5,000",
+      "reporting": "이메일",
+      "payment": "PayPal",
+      "policy": "https://www.whatruns.com/bug-bounty",
+      "payoutEvidence": {
+        "quote": "The bounty is paid via Paypal.",
+        "url": "https://www.whatruns.com/bug-bounty"
+      },
+      "sources": [],
+      "note": "WhatRuns가 보상 여부를 판단합니다. 신고자는 수령 대신 기부를 선택할 수 있습니다.",
+      "aliases": ""
+    },
+    {
+      "name": "Fintual",
+      "operator": "Fintual",
+      "category": "금융",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": 100,
+      "maximum": 10000,
+      "reward": "US$100–10,000 이상",
+      "reporting": "이메일",
+      "payment": "칠레는 은행 송금, 해외는 PayPal",
+      "policy": "https://fintual.com/security-policy.txt",
+      "payoutEvidence": {
+        "quote": "Anywhere outside Chile: We will ask you for your paypal email, so we can make a transfer to your account.",
+        "url": "https://fintual.com/security-policy.txt"
+      },
+      "sources": [],
+      "note": "칠레 거주자는 현지 지급 서류가 필요합니다. 가장 높은 등급에 US$10,000 이상의 보상 가능성이 열려 있습니다.",
+      "aliases": ""
+    },
+    {
+      "name": "PubNub",
+      "operator": "PubNub",
+      "category": "개발 도구·AI",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": null,
+      "minimum": null,
+      "maximum": null,
+      "reward": "개별 산정",
+      "reporting": "이메일",
+      "payment": "PayPal",
+      "policy": "https://www.pubnub.com/bug-bounty-policy/",
+      "payoutEvidence": {
+        "quote": "Once the report is reviewed and the Bug Bounty award is allocated, the award is paid only using PayPal.",
+        "url": "https://www.pubnub.com/bug-bounty-policy/"
+      },
+      "sources": [],
+      "note": "2026년 12월 1일 시행 정책에서 공식 지원 이메일 접수, 자체 분류, PayPal 지급을 각각 명시합니다.",
+      "aliases": ""
+    },
+    {
+      "name": "Nuuvem",
+      "operator": "Nuuvem",
+      "category": "전자상거래",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": 100,
+      "maximum": 5000,
+      "reward": "US$100–5,000",
+      "reporting": "이메일",
+      "payment": "국제 은행 송금 또는 PayPal",
+      "policy": "https://www.nuuvem.com/us-en/security",
+      "payoutEvidence": {
+        "quote": "we offer payments via international bank transfer.",
+        "url": "https://www.nuuvem.com/us-en/security"
+      },
+      "sources": [],
+      "note": "Nuuvem 보안팀이 직접 심사합니다. 브라질 거주자의 지급액은 헤알로 환산합니다.",
+      "aliases": ""
+    },
+    {
+      "name": "Silver Gold Bull",
+      "operator": "Silver Gold Bull",
+      "category": "전자상거래",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": 300,
+      "maximum": 2000,
+      "reward": "US$300–2,000",
+      "reporting": "이메일",
+      "payment": "PayPal",
+      "policy": "https://silvergoldbull.com/bug-bounty",
+      "payoutEvidence": {
+        "quote": "Payment for all eligible bug reports will be made via PayPal.",
+        "url": "https://silvergoldbull.com/bug-bounty"
+      },
+      "sources": [],
+      "note": "회사가 심각도를 판단합니다. 공식 정책에 현금 지급과 스토어 크레딧 선택지가 있습니다.",
+      "aliases": ""
+    },
+    {
+      "name": "Chargetrip",
+      "operator": "Chargetrip",
+      "category": "업무 SaaS",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "EUR",
+      "minimum": null,
+      "maximum": 25,
+      "reward": "통상 최대 €25",
+      "reporting": "이메일",
+      "payment": "PayPal",
+      "policy": "https://www.chargetrip.com/legal/security",
+      "payoutEvidence": {
+        "quote": "All rewards will be paid through PayPal after personal identification is provided",
+        "url": "https://www.chargetrip.com/legal/security"
+      },
+      "sources": [],
+      "note": "회사는 본인 확인 뒤 PayPal로 보상합니다. 예외적인 경우 기본 상한을 넘을 수 있습니다.",
+      "aliases": ""
+    },
+    {
+      "name": "Scribble Maps",
+      "operator": "Scribble Maps",
+      "category": "웹 서비스",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": 25,
+      "maximum": 2000,
+      "reward": "US$25–2,000",
+      "reporting": "자체 포털",
+      "payment": "Wise 또는 PayPal",
+      "policy": "https://help.scribblemaps.com/hc/en-us/articles/360049250211-Vulnerabilities-And-Bounties",
+      "payoutEvidence": {
+        "quote": "We only do payments via wise or paypal.",
+        "url": "https://help.scribblemaps.com/hc/en-us/articles/360049250211-Vulnerabilities-And-Bounties"
+      },
+      "sources": [],
+      "note": "자동 분류 뒤 담당자가 검토합니다. 포털 로그인과 월 지급 예산 조건이 적용됩니다.",
+      "aliases": ""
+    },
+    {
+      "name": "Volkis",
+      "operator": "Volkis",
+      "category": "보안",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "AUD",
+      "minimum": 256,
+      "maximum": 1337,
+      "reward": "A$256–1,337",
+      "reporting": "이메일",
+      "payment": "은행 송금·Wise·PayPal",
+      "policy": "https://www.volkis.com.au/vulnerability-disclosure/",
+      "payoutEvidence": {
+        "quote": "Rewards are in Australian dollars (AUD) and can be paid internationally via bank transfer, Wise, Paypal, or cryptocurrency.",
+        "url": "https://www.volkis.com.au/vulnerability-disclosure/"
+      },
+      "sources": [],
+      "note": "Volkis가 이메일로 접수하고 자체 검증합니다. 은행 송금, Wise, PayPal로 호주 달러를 받을 수 있습니다.",
+      "aliases": ""
+    },
+    {
+      "name": "Global Media & Entertainment",
+      "operator": "Global Media & Entertainment",
+      "category": "미디어",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": null,
+      "minimum": null,
+      "maximum": null,
+      "reward": "개별 산정",
+      "reporting": "이메일",
+      "payment": "본인 명의 은행 송금",
+      "policy": "https://global.com/bug-bounty-policy/",
+      "payoutEvidence": {
+        "quote": "We will make commercially reasonable efforts to make payment to the bank account set out in a valid invoice.",
+        "url": "https://global.com/bug-bounty-policy/"
+      },
+      "sources": [],
+      "note": "Global 내부 팀이 심사합니다. 발주서와 일치하는 인보이스 및 은행계좌가 필요합니다.",
+      "aliases": ""
+    },
+    {
+      "name": "Synology",
+      "operator": "Synology",
+      "category": "전자기기",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": null,
+      "maximum": 30000,
+      "reward": "최대 US$30,000",
+      "reporting": "자체 양식",
+      "payment": "미화 송금",
+      "policy": "https://www.synology.com/en-global/security/bounty_program",
+      "payoutEvidence": {
+        "quote": "Your reward will be transferred to you upon completion of the process.",
+        "url": "https://www.synology.com/en-global/security/bounty_program"
+      },
+      "sources": [
+        "https://www.synology.com/de-de/security/bounty_program#scope_and_reward",
+        "https://synoform.synology.com/form/bounty?from_url=https%3A%2F%2Fwww.synology.com%2Fsecurity%2Fbounty_program"
+      ],
+      "note": "Synology 보안팀이 공식 양식으로 제보를 받아 직접 평가합니다. 공식 정책은 심사가 끝난 뒤 보상금을 송금한다고 명시합니다.",
+      "aliases": "시놀로지"
+    },
+    {
+      "name": "Google Android & Devices",
+      "operator": "Google",
+      "category": "전자기기",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": null,
+      "maximum": 1500000,
+      "reward": "최대 US$1,500,000",
+      "reporting": "Google Bug Hunters",
+      "payment": "Google Payments 선택 가능",
+      "policy": "https://bughunters.google.com/about/rules/android-friends/android-and-google-devices-security-reward-program-rules",
+      "payoutEvidence": {
+        "quote": "If Google Payments is your selected payment option",
+        "url": "https://bughunters.google.com/about/rules/android-friends/android-and-google-devices-security-reward-program-rules"
+      },
+      "sources": [],
+      "note": "Google이 자체 포털에서 접수·평가합니다. 정책에서 Google Payments를 선택 가능한 지급 경로로 명시합니다.",
+      "aliases": "구글"
+    },
+    {
+      "name": "Google Chrome",
+      "operator": "Google",
+      "category": "개발 도구·AI",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": null,
+      "maximum": null,
+      "reward": "등급별 산정 및 조건부 보너스",
+      "reporting": "Google Bug Hunters",
+      "payment": "Google Payments 선택 가능",
+      "policy": "https://bughunters.google.com/about/rules/chrome-friends/chrome-vulnerability-reward-program-rules",
+      "payoutEvidence": {
+        "quote": "If Google Payments is your selected payment option",
+        "url": "https://bughunters.google.com/about/rules/chrome-friends/chrome-vulnerability-reward-program-rules"
+      },
+      "sources": [],
+      "note": "Chrome 자체 보상표와 Google Payments 선택을 확인했습니다. 횟수가 제한된 US$250,000 보너스는 2026년 10월 배정 완료입니다.",
+      "aliases": "구글"
+    },
+    {
+      "name": "Google ChromeOS",
+      "operator": "Google",
+      "category": "전자기기",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": null,
+      "maximum": 500000,
+      "reward": "최대 US$500,000",
+      "reporting": "Google Bug Hunters",
+      "payment": "Google Payments 선택 가능",
+      "policy": "https://bughunters.google.com/about/rules/chrome-friends/chromeos-vulnerability-reward-program-rules",
+      "payoutEvidence": {
+        "quote": "If Google Payments is your selected payment option",
+        "url": "https://bughunters.google.com/about/rules/chrome-friends/chromeos-vulnerability-reward-program-rules"
+      },
+      "sources": [],
+      "note": "ChromeOS 독립 보상표와 Google 자체 접수, Google Payments 선택을 확인했습니다.",
+      "aliases": "구글"
+    },
+    {
+      "name": "Tarsnap",
+      "operator": "Tarsnap",
+      "category": "보안",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": 100,
+      "maximum": null,
+      "reward": "US$100 이상 현금 가능",
+      "reporting": "이메일",
+      "payment": "미국 달러 수표",
+      "policy": "https://www.tarsnap.com/bugbounty.html",
+      "payoutEvidence": {
+        "quote": "Bounties of $100 or more will be awarded as Tarsnap account credits or via US dollar cheque",
+        "url": "https://www.tarsnap.com/bugbounty.html"
+      },
+      "sources": [],
+      "note": "US$100 이상은 수표 또는 Tarsnap 크레딧 중 선택합니다. 더 적은 금액은 크레딧입니다.",
+      "aliases": ""
+    },
+    {
+      "name": "Five Digital Solutions",
+      "operator": "Five Digital Solutions",
+      "category": "업무 SaaS",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "SAR",
+      "minimum": 60,
+      "maximum": 3000,
+      "reward": "SAR 60–3,000",
+      "reporting": "이메일·자체 양식",
+      "payment": "은행 송금",
+      "policy": "https://five.sa/bug-bounty",
+      "payoutEvidence": {
+        "quote": "By bank transfer, once the fix is confirmed.",
+        "url": "https://five.sa/bug-bounty"
+      },
+      "sources": [],
+      "note": "자체 팀이 심각도를 정하고 수정 확인 뒤 사우디 리얄을 송금합니다.",
+      "aliases": ""
+    },
+    {
+      "name": "21bitcoin",
+      "operator": "FIOR Digital",
+      "category": "금융",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "EUR",
+      "minimum": null,
+      "maximum": null,
+      "reward": "개별 산정",
+      "reporting": "자체 양식 (추가 정보는 이메일)",
+      "payment": "SEPA 은행 송금",
+      "policy": "https://21bitcoin.app/en/bug-bounty",
+      "payoutEvidence": {
+        "quote": "Payments are made exclusively in EUR to a SEPA bank account.",
+        "url": "https://21bitcoin.app/en/bug-bounty"
+      },
+      "sources": [],
+      "note": "첫 제보는 공식 제출 양식으로 하고 추가 정보는 security@fior.digital로 보냅니다. 운영사 FIOR Digital에 유로 인보이스를 내고 SEPA 계좌로 받습니다.",
+      "aliases": ""
+    },
+    {
+      "name": "Buckaroo",
+      "operator": "Buckaroo",
+      "category": "금융",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": null,
+      "minimum": null,
+      "maximum": null,
+      "reward": "개별 산정",
+      "reporting": "이메일",
+      "payment": "SEPA 은행 송금",
+      "policy": "https://www.buckaroo.nl/media/fwdj2uvv/responsible-disclosure-policy-eng.pdf",
+      "payoutEvidence": {
+        "quote": "Rewards can only be paid to a bank account within the SEPA area.",
+        "url": "https://www.buckaroo.nl/media/fwdj2uvv/responsible-disclosure-policy-eng.pdf"
+      },
+      "sources": [],
+      "note": "공식 영문 정책에서 자체 평가와 SEPA 권역의 계좌 지급을 확인했습니다. 높은 등급과 치명 등급에 적용합니다.",
+      "aliases": ""
+    },
+    {
+      "name": "BitBox / Shift Crypto",
+      "operator": "Shift Crypto",
+      "category": "전자기기",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": null,
+      "minimum": null,
+      "maximum": null,
+      "reward": "개별 산정",
+      "reporting": "이메일",
+      "payment": "은행 송금 가능",
+      "policy": "https://bitbox.swiss/policies/bug-bounty-policy/",
+      "payoutEvidence": {
+        "quote": "Rewards can be paid by bank wire transfer or on-chain bitcoin (BTC) payment.",
+        "url": "https://bitbox.swiss/policies/bug-bounty-policy/"
+      },
+      "sources": [],
+      "note": "Shift Crypto 보안팀이 직접 검증합니다. 은행 송금 또는 비트코인 중 은행 송금으로 현금 수령이 가능합니다.",
+      "aliases": ""
+    },
+    {
+      "name": "Paysera",
+      "operator": "Paysera",
+      "category": "금융",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "EUR",
+      "minimum": null,
+      "maximum": null,
+      "reward": "개별 산정",
+      "reporting": "이메일",
+      "payment": "실명 확인된 Paysera 계좌",
+      "policy": "https://www.paysera.com/v2/en-RU/safety/bug-bounty-program",
+      "payoutEvidence": {
+        "quote": "All bounty payments can be made only in euros to an identified Paysera account.",
+        "url": "https://www.paysera.com/v2/en-RU/safety/bug-bounty-program"
+      },
+      "sources": [],
+      "note": "Paysera가 직접 심사하고, 신고자 본인의 Paysera 계좌에 유로로 지급합니다.",
+      "aliases": ""
+    },
+    {
+      "name": "QNAP",
+      "operator": "QNAP",
+      "category": "전자기기",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": null,
+      "maximum": 20000,
+      "reward": "최대 US$20,000",
+      "reporting": "이메일",
+      "payment": "미국 달러 PayPal",
+      "policy": "https://www.qnap.com/en/security-bounty-program",
+      "payoutEvidence": {
+        "quote": "All reward will be transmitted through PayPal in US Dollars only.",
+        "url": "https://www.qnap.com/go/legal/qnap-security-bounty-program-terms-and-conditions"
+      },
+      "sources": [
+        "https://www.qnap.com/go/legal/qnap-security-bounty-program-terms-and-conditions"
+      ],
+      "note": "QNAP PSIRT가 직접 평가합니다. 연결된 공식 약관은 모든 보상금을 미국 달러 PayPal로 송금한다고 명시합니다.",
+      "aliases": "큐냅"
+    },
+    {
+      "name": "Mintlify",
+      "operator": "Mintlify",
+      "category": "개발 도구·AI",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": null,
+      "maximum": null,
+      "reward": "개별 산정",
+      "reporting": "이메일",
+      "payment": "PayPal Goods & Services",
+      "policy": "https://www.mintlify.com/security/responsible-disclosure",
+      "payoutEvidence": {
+        "quote": "Bounties will be paid in US dollars, via Paypal Goods & Services",
+        "url": "https://www.mintlify.com/security/responsible-disclosure"
+      },
+      "sources": [],
+      "note": "Mintlify가 직접 접수해 검토합니다. 정책은 미국 달러 PayPal 지급을 명시합니다.",
+      "aliases": ""
+    },
+    {
+      "name": "Domain-Offensive (Greenmark IT)",
+      "operator": "Greenmark IT",
+      "category": "클라우드·호스팅",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "EUR",
+      "minimum": null,
+      "maximum": null,
+      "reward": "개별 산정",
+      "reporting": "이메일",
+      "payment": "PayPal",
+      "policy": "https://www.do.de/bug-bounty/",
+      "payoutEvidence": {
+        "quote": "Die Auszahlungen des Bug Bounty Programms erfolgen ausschließlich per PayPal.",
+        "url": "https://www.do.de/bug-bounty/"
+      },
+      "sources": [],
+      "note": "독일 Greenmark IT의 이메일로 접수하고 유로 보상금을 월말에 PayPal로 지급합니다.",
+      "aliases": ""
+    },
+    {
+      "name": "Adafruit",
+      "operator": "Adafruit",
+      "category": "전자기기",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": 25,
+      "maximum": 150,
+      "reward": "US$25–150 (가이드)",
+      "reporting": "이메일",
+      "payment": "PayPal 지급 가능",
+      "policy": "https://www.adafruit.com/reportingsecurityissues",
+      "payoutEvidence": {
+        "quote": "$100 to $150 via PayPal and/or store credit",
+        "url": "https://www.adafruit.com/reportingsecurityissues"
+      },
+      "sources": [],
+      "note": "회사가 직접 검증합니다. 정책은 PayPal 지급과 스토어 크레딧의 선택 가능성을 명시합니다.",
+      "aliases": ""
+    },
+    {
+      "name": "Accodeing",
+      "operator": "Accodeing",
+      "category": "업무 SaaS",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "EUR",
+      "minimum": 20,
+      "maximum": null,
+      "reward": "최소 €20",
+      "reporting": "이메일",
+      "payment": "인보이스·은행계좌",
+      "policy": "https://accodeing.com/security/policy",
+      "payoutEvidence": {
+        "quote": "We prefer to pay against an invoice.",
+        "url": "https://accodeing.com/security/policy"
+      },
+      "sources": [],
+      "note": "회사가 신고를 검증하고 보상액을 확정합니다. 인보이스에 수령 계좌 정보를 기재해 지급을 요청합니다.",
+      "aliases": ""
+    },
+    {
+      "name": "Amp",
+      "operator": "Amp",
+      "category": "개발 도구·AI",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": null,
+      "minimum": null,
+      "maximum": null,
+      "reward": "등급별 산정",
+      "reporting": "이메일",
+      "payment": "PayPal",
+      "policy": "https://ampcode.com/security",
+      "payoutEvidence": {
+        "quote": "Cash bounties are paid via PayPal.",
+        "url": "https://ampcode.com/security"
+      },
+      "sources": [],
+      "note": "Amp가 자체 이메일로 제보를 받고 심각도와 보상액을 결정합니다. 높음·치명 등급이 현금 보상 대상입니다.",
+      "aliases": ""
+    },
+    {
+      "name": "UPVED",
+      "operator": "UPVED",
+      "category": "교육",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": 50,
+      "maximum": 2500,
+      "reward": "US$50–2,500",
+      "reporting": "이메일",
+      "payment": "은행 송금 또는 PayPal",
+      "policy": "https://upved-website.vercel.app/bug-bounty",
+      "payoutEvidence": {
+        "quote": "Rewards are paid within 30 days of the report being validated, by bank transfer or PayPal.",
+        "url": "https://upved-website.vercel.app/bug-bounty"
+      },
+      "sources": [],
+      "note": "비영리 운영기관 UPVED가 공식 이메일로 접수하고 자체 심사합니다. 유효성 확인 후 30일 이내 지급한다고 명시합니다.",
+      "aliases": ""
+    },
+    {
+      "name": "NAVER 버그바운티",
+      "operator": "NAVER",
+      "category": "웹 서비스",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": null,
+      "maximum": 20000,
+      "reward": "최대 US$20,000 (계정 탈취)",
+      "reporting": "자체 플랫폼",
+      "payment": "USD 산정·원화 환산 지급",
+      "policy": "https://bugbounty.naver.com/",
+      "payoutEvidence": {
+        "quote": "버그의 영향력과 난이도에 따라 연간 $33,900 상당의 보상액이 지급되었다.",
+        "url": "https://navercorp.com/media/pressReleasesDetail?seq=34995"
+      },
+      "sources": [
+        "https://navercorp.com/media/pressReleasesDetail?seq=34995"
+      ],
+      "note": "2019년부터 자체 플랫폼으로 접수하고 NAVER Security Team이 검토합니다. 2025년에는 국내외 전문가 126명이 255건을 제보했습니다. 만 18세 이상이면 참여할 수 있고, 국적에 따라 리워드 수령 서류만 달라집니다.",
+      "aliases": "네이버 naver"
+    },
+    {
+      "name": "토스 버그바운티 챌린지",
+      "operator": "비바리퍼블리카(토스)",
+      "category": "금융",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "KRW",
+      "minimum": null,
+      "maximum": 30000000,
+      "reward": "취약점당 최대 3,000만원",
+      "reporting": "자체 홈페이지(본인인증 계정)",
+      "payment": "본인 명의 은행 계좌 송금",
+      "policy": "https://bugbounty.toss.im/policy",
+      "payoutEvidence": {
+        "quote": "리워드 수령에 필요한 은행 계좌 등의 정보는 참가자 본인의 것에 한하며, 제보자의 성명과 은행 계좌주의 성명이 동일해야 합니다.",
+        "url": "https://bugbounty.toss.im/policy"
+      },
+      "sources": [
+        "https://toss.im/tossfeed/article/bugbountychallenge"
+      ],
+      "note": "약관(2024-06-10 시행)에 상시 운영을 명시합니다. 참가 자격은 대한민국 국적 개인이며, 운영 주체(토스 또는 참가 계열사)가 리워드를 결정하고 송금 수수료를 부담합니다.",
+      "aliases": "토스 toss 비바리퍼블리카 토스뱅크 토스증권 토스페이먼츠"
+    },
+    {
+      "name": "리디 (RIDI)",
+      "operator": "리디",
+      "category": "미디어",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "KRW",
+      "minimum": 100000,
+      "maximum": 2000000,
+      "reward": "10만원–200만원 이상",
+      "reporting": "이메일",
+      "payment": "원화 포상금 (월말 일괄 정산)",
+      "policy": "https://ridi.dev/bounty.html",
+      "payoutEvidence": {
+        "quote": "포상금은 제보된 취약점이 패치된 후 이행점검을 마쳐주시면 지급됩니다.",
+        "url": "https://ridi.dev/bounty.html"
+      },
+      "sources": [
+        "https://ridi.dev/hall-of-fame"
+      ],
+      "note": "help@ridi.com으로 제보하면 리디 버그 바운티 대응팀이 심각도와 보고서를 검토해 포상액을 정합니다. 포상금은 매월 마지막 영업일이 포함된 주에 일괄 정산합니다.",
+      "aliases": "리디북스 ridibooks 리디셀렉트"
+    },
+    {
+      "name": "HSPACE (HVE)",
+      "operator": "HSPACE",
+      "category": "보안",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "KRW",
+      "minimum": 50000,
+      "maximum": 2000000,
+      "reward": "5만–200만원 (Low–Critical)",
+      "reporting": "자체 제보 폼",
+      "payment": "원화 포상금 (매달 25일 지급)",
+      "policy": "https://hspace.io/bugbounty",
+      "payoutEvidence": {
+        "quote": "패치 완료 및 이행 점검 후 지급",
+        "url": "https://hspace.io/bugbounty"
+      },
+      "sources": [
+        "https://hspace.io/u/bugbounty",
+        "https://hspace.io/hall-of-fame"
+      ],
+      "note": "HSPACE가 HVE 번호를 부여해 직접 검증하고 CVSS 기반으로 포상금을 책정합니다. 베타 운영을 거쳐 전체 회원으로 확대됐고, 포상금은 조치 완료 후 협의해 매달 25일 지급합니다.",
+      "aliases": "에이치스페이스 HVE"
+    },
+    {
+      "name": "지니언스 (Genians)",
+      "operator": "지니언스",
+      "category": "보안",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "KRW",
+      "minimum": 240000,
+      "maximum": 9000000,
+      "reward": "24만–900만원",
+      "reporting": "공식 신고 양식(구글폼)",
+      "payment": "한국 계좌 원화·해외 계좌 달러 송금",
+      "policy": "https://www.genians.co.kr/bug-bounty/policy/",
+      "payoutEvidence": {
+        "quote": "한국의 은행 계좌를 보유한 참가자 : 포상 금액을 원화로 한국의 은행 계좌로 지급합니다.",
+        "url": "https://www.genians.co.kr/bug-bounty/policy/"
+      },
+      "sources": [
+        "https://www.genians.co.kr/products/bug-bounty",
+        "https://www.genians.co.kr/bug-bounty/faq"
+      ],
+      "note": "약관(2026-01-26 적용)에 상시 진행을 명시합니다. 지니언스가 적격성과 포상액을 직접 결정하며, 외국 계좌 보유자는 달러로 받습니다.",
+      "aliases": "지니언스 genian NAC"
+    },
+    {
+      "name": "Proton",
+      "operator": "Proton AG",
+      "category": "메시징·이메일",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": 1000,
+      "maximum": 100000,
+      "reward": "US$1,000–100,000 (Medium 이상)",
+      "reporting": "자체 양식·이메일",
+      "payment": "미국 달러 보상금",
+      "policy": "https://proton.me/security/bug-bounty",
+      "payoutEvidence": {
+        "quote": "The first valid reporter of each qualifying vulnerability receives the corresponding payout after Proton confirms the issue and deploys a fix.",
+        "url": "https://proton.me/security/bug-bounty"
+      },
+      "sources": [],
+      "note": "Proton 보안·엔지니어링 팀으로 구성된 심사위원회가 보상을 결정합니다. Low 등급은 기본적으로 금전 보상이 없습니다. 정책에는 USD 금액표만 있고 송금 수단 명칭은 적혀 있지 않습니다.",
+      "aliases": "프로톤 protonmail proton mail proton vpn"
+    },
+    {
+      "name": "Kagi",
+      "operator": "Kagi",
+      "category": "웹 서비스",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": 50,
+      "maximum": 1000,
+      "reward": "US$50–1,000",
+      "reporting": "이메일",
+      "payment": "PayPal·Wise·은행 송금 (USD)",
+      "policy": "https://help.kagi.com/kagi/privacy/bug-bounty-program.html",
+      "payoutEvidence": {
+        "quote": "Bug Bounty rewards will be paid by PayPal, Wise or Bank (if your bank supports international money transfers) in U.S. dollars after the bug is fixed.",
+        "url": "https://help.kagi.com/kagi/privacy/bug-bounty-program.html"
+      },
+      "sources": [],
+      "note": "security@kagi.com으로 접수하면 Kagi 보안팀이 심각도와 보상액을 정합니다.",
+      "aliases": "카기 orion"
+    },
+    {
+      "name": "CAKE.com (Clockify·Plaky·Pumble)",
+      "operator": "CAKE.com",
+      "category": "업무 SaaS",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": 100,
+      "maximum": 2500,
+      "reward": "US$100–2,500",
+      "reporting": "자체 양식",
+      "payment": "국제 은행 송금",
+      "policy": "https://security.cake.com/",
+      "payoutEvidence": {
+        "quote": "We can only pay you via international wire transfer.",
+        "url": "https://security.cake.com/"
+      },
+      "sources": [],
+      "note": "CAKE.com 보안팀이 자체 양식으로 접수해 분류와 보상을 결정합니다. 수정 후 제보자 재검증이 끝나면 인보이스를 받아 지급합니다.",
+      "aliases": "클락키파이 clockify pumble plaky 케이크"
+    },
+    {
+      "name": "Hunter",
+      "operator": "Hunter",
+      "category": "업무 SaaS",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": null,
+      "maximum": null,
+      "reward": "심각도별 산정 (상·하한 없음)",
+      "reporting": "공식 양식(구글폼)",
+      "payment": "PayPal",
+      "policy": "https://hunter.io/security-bounty-program",
+      "payoutEvidence": {
+        "quote": "Rewards will be sent using Paypal once the vulnerability has been fixed.",
+        "url": "https://hunter.io/security-bounty-program"
+      },
+      "sources": [
+        "https://forms.gle/8mbsZRszZdB7X8jJ7"
+      ],
+      "note": "Hunter가 공식 양식으로 직접 접수하고, 패치 후 PayPal로 지급합니다. PayPal 수수료는 보상액에서 차감됩니다.",
+      "aliases": "hunter.io 헌터"
+    },
+    {
+      "name": "Trezor",
+      "operator": "SatoshiLabs",
+      "category": "전자기기",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": null,
+      "maximum": 100000,
+      "reward": "최대 US$100,000 (펌웨어 기준)",
+      "reporting": "이메일",
+      "payment": "비트코인 (요청 시 EUR)",
+      "policy": "https://trezor.io/other/partner-portal/for-developers/trezor-bug-bounty-program-scope-rules-and-rewards",
+      "payoutEvidence": {
+        "quote": "Rewards will be paid directly to the researcher in Bitcoin, based on the USD/BTC exchange rate at the time of payment.",
+        "url": "https://trezor.io/other/partner-portal/for-developers/trezor-bug-bounty-program-scope-rules-and-rewards"
+      },
+      "sources": [],
+      "note": "security@satoshilabs.com으로 접수하면 Trezor 보안팀이 검증하고 보상액을 정합니다. 요청하면 유로로도 지급합니다.",
+      "aliases": "트레저 satoshilabs"
+    },
+    {
+      "name": "Kraken",
+      "operator": "Kraken",
+      "category": "금융",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": "USD",
+      "minimum": 500,
+      "maximum": 1500000,
+      "reward": "US$500–1,500,000 (BTC 환산)",
+      "reporting": "이메일",
+      "payment": "비트코인 (인증된 Kraken 계정)",
+      "policy": "https://www.kraken.com/features/security/bug-bounty",
+      "payoutEvidence": {
+        "quote": "All payouts will proceed in BTC to your verified Kraken Account and are defined as a guideline and subject to change.",
+        "url": "https://www.kraken.com/features/security/bug-bounty"
+      },
+      "sources": [
+        "https://support.kraken.com/articles/360001368823-geographic-restrictions-for-kraken-services"
+      ],
+      "note": "Kraken 보안팀이 분류·평가합니다. 지급을 받으려면 Intermediate 인증 이상의 활성 Kraken 계정이 필요하며, Kraken 이용 금지 지역에 한국은 없습니다.",
+      "aliases": "크라켄"
+    },
+    {
+      "name": "Ledger",
+      "operator": "Ledger",
+      "category": "전자기기",
+      "status": "direct",
+      "statusLabel": "직접 지급 확인",
+      "currency": null,
+      "minimum": null,
+      "maximum": null,
+      "reward": "개별 산정",
+      "reporting": "자체 양식",
+      "payment": "비트코인",
+      "policy": "https://donjon.ledger.com/bounty/",
+      "payoutEvidence": {
+        "quote": "Bounties will be paid directly to the researcher using Bitcoin.",
+        "url": "https://donjon.ledger.com/bounty/"
+      },
+      "sources": [],
+      "note": "Ledger 보안팀(Donjon)이 검증하고 영향받는 데이터의 민감도에 따라 금액을 정합니다. 프랑스 제재 대상국 거주자는 제외됩니다.",
+      "aliases": "레저 donjon"
+    }
+  ]
+}
